@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tea Haven | The Best Tea in Town</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍃 Tea Haven</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Welcome to Tea Haven</h2>
+    <p>Relax with our handcrafted organic teas brewed with love.</p>
+    <button onclick="scrollToMenu()">Explore Menu</button>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Our Tea Selection</h2>
+    <div class="tea-items">
+      <div class="tea-card">
+        <img src="images/green-tea.jpg" alt="Green Tea" />
+        <h3>Green Tea</h3>
+        <p>Fresh and revitalizing, full of antioxidants.</p>
+      </div>
+      <div class="tea-card">
+        <img src="images/black-tea.jpg" alt="Black Tea" />
+        <h3>Black Tea</h3>
+        <p>Strong, bold flavor for the perfect start to your day.</p>
+      </div>
+      <div class="tea-card">
+        <img src="images/herbal-tea.jpg" alt="Herbal Tea" />
+        <h3>Herbal Tea</h3>
+        <p>Soothing blends with natural herbs and spices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We started Tea Haven to share our passion for authentic teas sourced ethically from local farmers. Our goal is to bring warmth and serenity to your cup, one sip at a time.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Tea Haven | Made with 💚 by [Your Name]</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
